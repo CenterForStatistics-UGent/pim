@@ -4,6 +4,10 @@ pim package
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 [![Build\_Status](https://travis-ci.org/CenterForStatistics-UGent/pim.svg?branch=master)](https://travis-ci.org/CenterForStatistics-UGent/pim) [![CRAN\_Status\_Badge](http://www.r-pkg.org/badges/version/pim)](http://cran.r-project.org/package=pim)
 
+Note
+--------
+This repository is a modified version of the official R-package pim, available on [CenterForStatistics-UGent](https://github.com/CenterForStatistics-UGent/pim), incorporating S3 tidier methods as recommended by the developer team of the R-package [broom](https://cran.r-project.org/web/packages/broom/vignettes/adding-tidiers.html). S3 methods allow the use of the R-package [mice](https://cran.r-project.org/web/packages/mice/index.html). 
+
 Overview
 --------
 
